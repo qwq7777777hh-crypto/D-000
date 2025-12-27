@@ -1,0 +1,7 @@
+{
+  "name": "CELLULAR AUTOMATA（自适应任何设备版）",
+  "description": "A futuristic high-tech interface for genetic sequence encoding, DNA database management, and spectral sonification of binary data.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
